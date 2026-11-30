@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Backgrounds & Surfaces -->
+    <color name="bg_brutalist_dark">#121212</color>
+    <color name="surface_card">#1E1E1E</color>
+    <color name="surface_input">#2A2A2A</color>
+
+    <!-- Primary Accents -->
+    <color name="accent_cyan">#00E5FF</color>         <!-- Buttons, Tier text, Active Nav -->
+    <color name="accent_cyan_dim">#004D4D</color>     <!-- Dimmed borders, secondary fills -->
+
+    <!-- Status & Feedback -->
+    <color name="status_correct_green">#00E676</color> <!-- Streaks, Correct Feedback -->
+    <color name="status_error_red">#FF3B30</color>     <!-- Collision, Incorrect Answers -->
+    <color name="status_warning_yellow">#FFCC00</color> <!-- Overlap Detection -->
+
+    <!-- Typography & Lines -->
+    <color name="text_primary_white">#FFFFFF</color>
+    <color name="text_secondary_gray">#8E8E93</color>
+    <color name="stroke_grid_gray">#333333</color>
+</resources>

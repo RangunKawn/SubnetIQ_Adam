@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_study"
+        android:icon="@drawable/ic_study"
+        android:title="Study" />
+
+    <item
+        android:id="@+id/nav_drill"
+        android:icon="@drawable/ic_drill"
+        android:title="Drill" />
+
+    <item
+        android:id="@+id/nav_topology"
+        android:icon="@drawable/ic_topology"
+        android:title="Topology" />
+</menu>
